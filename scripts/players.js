@@ -27,6 +27,26 @@ export const players = {
         },
       },
     },
+    donnarumma: {
+      firstName: "Джанлуиджи",
+      lastName: "Доннарумма",
+      team: "Манчестер Сити",
+      stats: {
+        "26/27": {
+          4: {
+            minutesOnField: [90, 2],
+            saves: [4, 1],
+            missedGoals: [2, -1],
+          },
+          5: {
+            minutesOnField: [90, 2],
+            saves: [1, 0],
+            missedGoals: [2, -1],
+            yellowCard: [1, -1],
+          },
+        },
+      },
+    },
     joanGarcia: {
       firstName: "Жоан",
       lastName: "Гарсия",
@@ -198,6 +218,16 @@ export const players = {
           3: {
             minutesOnField: [59, 1],
           },
+          4: {
+            minutesOnField: [90, 2],
+            cleanSheet: [true, 4],
+            tackles: [3, 1],
+          },
+          5: {
+            minutesOnField: [50, 1],
+            assists: [1, 3],
+            tackles: [2, 0],
+          },
         },
       },
     },
@@ -306,6 +336,20 @@ export const players = {
         },
       },
     },
+    guehi: {
+      firstName: "Марк",
+      lastName: "Гехи",
+      team: "Манчестер Сити",
+      stats: {
+        "26/27": {
+          4: {
+            minutesOnField: [90, 2],
+            missedGoals: [2, -1],
+            tackles: [3, 1],
+          },
+        },
+      },
+    },
     gvardiol: {
       firstName: "Йошко",
       lastName: "Гвардиол",
@@ -404,6 +448,16 @@ export const players = {
             minutesOnField: [74, 2],
             missedGoals: [2, -1],
             tackles: [6, 2],
+          },
+          4: {
+            minutesOnField: [90, 2],
+            missedGoals: [3, -1],
+            tackles: [5, 1],
+          },
+          5: {
+            minutesOnField: [90, 2],
+            cleanSheet: [true, 4],
+            tackles: [4, 1],
           },
         },
       },
@@ -518,6 +572,19 @@ export const players = {
             missedGoals: [1, 0],
             tackles: [4, 1],
             captain: true,
+          },
+        },
+        "26/27": {
+          4: {
+            minutesOnField: [90, 2],
+            assists: [1, 3],
+            cleanSheet: [true, 4],
+            tackles: [8, 2],
+          },
+          5: {
+            minutesOnField: [90, 2],
+            missedGoals: [2, -1],
+            tackles: [9, 3],
           },
         },
       },
@@ -663,6 +730,15 @@ export const players = {
             missedGoals: [3, -1],
             tackles: [6, 2],
           },
+          4: {
+            minutesOnField: [90, 2],
+            missedGoals: [3, -1],
+            tackles: [6, 2],
+          },
+          5: {
+            minutesOnField: [17, 1],
+            tackles: [2, 0],
+          },
         },
       },
     },
@@ -705,6 +781,11 @@ export const players = {
             minutesOnField: [90, 2],
             goals: [1, 5],
             tackles: [3, 1],
+          },
+          4: {
+            minutesOnField: [83, 2],
+            assists: [1, 3],
+            tackles: [8, 2],
           },
         },
       },
@@ -794,6 +875,16 @@ export const players = {
             minutesOnField: [82, 2],
             goals: [1, 5],
             cleanSheet: [true, 1],
+            tackles: [2, 0],
+          },
+          4: {
+            minutesOnField: [87, 2],
+            goals: [1, 5],
+            yellowCard: [1, -1],
+            tackles: [1, 0],
+          },
+          5: {
+            minutesOnField: [90, 2],
             tackles: [2, 0],
           },
         },
@@ -916,6 +1007,19 @@ export const players = {
             cleanSheet: [true, 1],
             earnedPenalty: [1, 2],
             tackles: [2, 0],
+          },
+        },
+      },
+    },
+    kimmich: {
+      firstName: "Йозуа",
+      lastName: "Киммих",
+      team: "Бавария",
+      stats: {
+        "26/27": {
+          5: {
+            minutesOnField: [90, 2],
+            tackles: [7, 2],
           },
         },
       },
@@ -1202,6 +1306,20 @@ export const players = {
         },
       },
     },
+    rosario: {
+      firstName: "Пабло",
+      lastName: "Росарио",
+      team: "Порту",
+      stats: {
+        "26/27": {
+          5: {
+            minutesOnField: [90, 2],
+            cleanSheet: [true, 1],
+            tackles: [10, 3],
+          },
+        },
+      },
+    },
     simeone: {
       firstName: "Джулиано",
       lastName: "Симеоне",
@@ -1263,6 +1381,16 @@ export const players = {
             goals: [1, 5],
             tackles: [9, 3],
             playerOfTheMatch: [true, 3],
+          },
+          4: {
+            minutesOnField: [90, 2],
+            tackles: [2, 0],
+          },
+          5: {
+            minutesOnField: [90, 2],
+            assists: [1, 3],
+            cleanSheet: [true, 1],
+            tackles: [5, 1],
           },
         },
       },
@@ -1421,6 +1549,9 @@ export const players = {
             goals: [2, 8],
             playerOfTheMatch: [true, 3],
             captain: true,
+          },
+          4: {
+            minutesOnField: [34, 1],
           },
         },
       },
@@ -1669,6 +1800,18 @@ export const players = {
             goals: [1, 4],
             playerOfTheMatch: [true, 3],
           },
+          4: {
+            minutesOnField: [90, 2],
+            goals: [1, 4],
+            tackles: [1, 0],
+            captain: true,
+          },
+          5: {
+            minutesOnField: [90, 2],
+            assists: [1, 3],
+            goals: [2, 8],
+            playerOfTheMatch: [true, 3],
+          },
         },
       },
     },
@@ -1722,6 +1865,12 @@ export const players = {
             minutesOnField: [90, 2],
             goals: [2, 8],
             tackles: [2, 0],
+          },
+          5: {
+            minutesOnField: [86, 2],
+            goals: [2, 8],
+            missingPenalty: [1, -2],
+            captain: true,
           },
         },
       },

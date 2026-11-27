@@ -931,7 +931,7 @@ footer svg {
 @media screen and (max-width: 960px) {
   :root {
     --header-image: url(https://shoneal.github.io/fantasy/images/header-mobile.avif);
-    --padding-desktop: 16px;
+    --padding-desktop: 10px;
     --avatar-size: 120px;
     --badge-size: 24px;
     --spacing: 24px;
